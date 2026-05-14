@@ -1,0 +1,4 @@
+customer_id,name,age,city,total_spent
+1,Alice,25,Boston,120.50
+2,Bob,31,New York,89.99
+3,Charlie,22,Chicago,45.00
